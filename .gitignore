@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.cache/
+.tmp/
+# Bài mẫu (6,8 GB) và trọng số: tự ghi, tự luyện hoặc tải về
+bai_mau*/
+hoc_san/
+*.pt
+*.safetensors
+*.npz
+*.tar
+*.mp4
+MUJOCO_LOG.TXT

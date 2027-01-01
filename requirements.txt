@@ -1,0 +1,9 @@
+mujoco==3.8.1
+lerobot==0.7.1
+torch==2.15.0
+torchvision==0.29.1
+transformers==5.22.2
+safetensors==0.8.0
+numpy==2.5.5
+opencv-python-headless==4.14.0.94
+matplotlib
